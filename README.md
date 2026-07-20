@@ -1,4 +1,4 @@
-# 🧠 Machine Learning Algorithms Explained with Python
+# ML-Algorithms-Explained
 
 This repository contains detailed explanations and Python implementations of **five fundamental machine learning and data mining algorithms**:
 
