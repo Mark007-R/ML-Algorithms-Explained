@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+mlxtend      # Association Rules (apriori)
+openpyxl     # Linear_Regression reads .xlsx files
+jupyter
