@@ -73,5 +73,17 @@ A data mining technique used to uncover relationships between variables in large
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/your-username/ML-Algorithms.git
-   cd ML-Algorithms
+   git clone https://github.com/Mark007-R/ML-Algorithms-Explained.git
+   cd ML-Algorithms-Explained
+   ```
+2. **Create a virtual environment and install the dependencies**
+   ```bash
+   python -m venv .venv
+   # Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+3. **Open the notebooks**
+   ```bash
+   jupyter notebook
+   ```
+   Open each notebook from its own folder so the dataset files next to it are found.
