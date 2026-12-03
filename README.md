@@ -65,7 +65,7 @@ A data mining technique used to uncover relationships between variables in large
 
 - Python 3.x
 - Jupyter Notebooks / Python scripts
-- Libraries: `numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn`
+- Libraries: `numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn`, `mlxtend`, `openpyxl`
 
 ---
 
