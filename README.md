@@ -98,7 +98,7 @@ A data mining technique used to uncover relationships between variables in large
 2. **Create a virtual environment and install the dependencies**
    ```bash
    python -m venv .venv
-   # Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+   # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
    pip install -r requirements.txt
    ```
 3. **Open the notebooks**
