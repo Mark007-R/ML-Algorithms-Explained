@@ -61,6 +61,25 @@ A data mining technique used to uncover relationships between variables in large
 
 ---
 
+## 📓 Notebook Guide
+
+| Folder | Notebook | Topic | Data |
+|---|---|---|---|
+| `Linear_Regression` | `02_02e.ipynb` | Importing data with pandas | `brics.csv`, `brics.xlsx` |
+| `Linear_Regression` | `03_02e.ipynb` | Summarizing data | `washers.csv` |
+| `Linear_Regression` | `03_04e.ipynb` | Visualizing data | `vehicles.csv` |
+| `Linear_Regression` | `04_02e.ipynb` | Handling missing data | `students.xlsx` |
+| `Linear_Regression` | `04_04e.ipynb` | Normalizing data | `vehicles.csv` |
+| `Linear_Regression` | `04_06e.ipynb` | Sampling data (train/test split) | `vehicles.csv` |
+| `Linear_Regression` | `05_02e.ipynb` | Building a linear regression model | `bikes.csv` |
+| `Logistic_Regression` | `04e.ipynb` | Classifying with logistic regression | `loan.csv` |
+| `Decision_Trees` | `02e.ipynb` | Classification trees | `loan.csv` |
+| `Decision_Trees` | `03e.ipynb` | Regression trees | `income.csv` |
+| `K_Means` | `02e.ipynb` | Segmenting customers with k-means | `mallcustomers.csv` |
+| `Association Rules` | `02_04e.ipynb` | Market basket analysis (apriori) | `groceries.csv` |
+
+---
+
 ## 🛠️ Technologies Used
 
 - Python 3.x
